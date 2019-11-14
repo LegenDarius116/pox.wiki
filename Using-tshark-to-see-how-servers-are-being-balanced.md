@@ -24,4 +24,10 @@ Step 4: From the mininet topology, have the client node (h4 in my case) navigate
 
 `h4 cd pox/pox/misc/loadbalancing/utils`
 
-Tbc
+`h4 sudo python get_stats.py -s 10.0.1.1 -n 100 -d 10000`
+
+This command will curl the lb server 100 times, with a 10ms delay in-between each curl.
+
+On the tshark terminals, you will see the ip address of the load balancing server several times.
+
+Ctrl+C all of them, and you will see how many requests that server has received after the TG has curled n times. You can then collect this data.
