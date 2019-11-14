@@ -19,3 +19,9 @@ In terminal for h1: `tshark -i s1-eth1 -Y http.request -T fields -e http.post`
 In terminal for h2: `tshark -i s1-eth2 -Y http.request -T fields -e http.post`
 <br></br>
 and so on for all the servers in the server farm...
+
+Step 4: From the mininet topology, have the client node (h4 in my case) navigate to and use Michael's TG to hit the load balancing server
+
+`h4 cd pox/pox/misc/loadbalancing/utils`
+
+Tbc
