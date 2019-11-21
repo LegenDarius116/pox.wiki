@@ -14,9 +14,9 @@ From the root directory of the POX source code, run the following command.
 
 Step 3: We can then open up more terminals that will run tshark. Tshark is the command-line only version of Wireshark. Each terminal will capture the packets received by each server in the simulated server farm.
 
-In terminal for h1: `tshark -i s1-eth1 -Y http.request -T fields -e http.post`
+In terminal for h1: `sudo tshark -i s1-eth1 -Y http.request -T fields -e http.host`
 <br></br>
-In terminal for h2: `tshark -i s1-eth2 -Y http.request -T fields -e http.post`
+In terminal for h2: `sudo tshark -i s1-eth2 -Y http.request -T fields -e http.host`
 <br></br>
 and so on for all the servers in the server farm...
 
