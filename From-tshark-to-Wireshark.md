@@ -113,3 +113,4 @@ Average bits/s
 —
 ```
 
+This was gathered by sending a burst of 100 GET requests at the POX Controller running the Least Connection server. With just one node running a traffic generator, all the traffic will go to one server because of timing. By the time that the server has finished and sent its reply, its load counter would have already been reset to zero. Because of the nature of LC (which picks the first minimally loaded server it finds), this setup will always pick the same server.
