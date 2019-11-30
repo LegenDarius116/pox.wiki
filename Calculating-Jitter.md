@@ -8,4 +8,4 @@ The filter is : ```ip.src==<client ip>```. *note: put your client ip*
 4. Sort the entries by time.
 ## Calculating
 5. Export as a `.csv` and open the file in excel.
-6. Run the variance on the time column and this will give you jitter.
+6. Run the variance function on the time column and this will give you jitter.
